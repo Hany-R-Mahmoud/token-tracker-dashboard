@@ -1,0 +1,69 @@
+[
+  {
+    "kind": "part",
+    "args": [
+      "Start with the question behind the chart|ابدأ بالسؤال اللي ورا الرسم",
+      {
+        "kind": "views",
+        "args": [
+          "Illustrative dashboard figures|أرقام لوحة توضيحية",
+          [
+            [
+              "Tokens|التوكنز",
+              [
+                "<div class=\"usage-chart\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div>",
+                {
+                  "kind": "note",
+                  "args": [
+                    "Wednesday · 24k sample tokens|الأربعاء · ٢٤ ألف توكن في المثال",
+                    "The example has a single mid-week spike. Filter by model to see where the volume changed.|المثال فيه قفزة واحدة في نص الأسبوع. فلتر حسب الموديل عشان تشوف الزيادة حصلت فين."
+                  ]
+                }
+              ]
+            ],
+            [
+              "Latency|زمن الاستجابة",
+              [
+                "<div class=\"usage-chart latency\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></div>",
+                {
+                  "kind": "note",
+                  "args": [
+                    "Latency rises a day later|زمن الاستجابة زاد يوم بعدها",
+                    "The two patterns peak at different times in this example. Check session timings before drawing a connection.|النمطين وصلوا للذروة في وقتين مختلفين في المثال. راجع أوقات الجلسات قبل ما تربط بينهم."
+                  ]
+                }
+              ]
+            ]
+          ]
+        ]
+      },
+      "telemetry"
+    ]
+  },
+  {
+    "kind": "part",
+    "args": [
+      "Go from trend to investigation|انقل من الاتجاه العام للجلسات",
+      {
+        "kind": "grid",
+        "args": [
+          [
+            [
+              "Provider|المزوّد",
+              "Check the provider view to see the scope of a reliability signal.|راجع شاشة المزوّد عشان تعرف مدى إشارة الاعتمادية."
+            ],
+            [
+              "Model or team|الموديل أو الفريق",
+              "Narrow the current slice and compare like-for-like runs.|ضيّق الجزء اللي بتراجعه وقارن تشغيلات شبه بعض."
+            ],
+            [
+              "Session|الجلسة",
+              "Look into the sessions behind the selected pattern.|افتح الجلسات اللي ورا النمط اللي اخترته."
+            ]
+          ],
+          "route"
+        ]
+      }
+    ]
+  }
+]

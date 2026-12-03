@@ -11,7 +11,7 @@ interface NavItem {
 }
 
 const NAV_ITEMS: NavItem[] = [
-  { path: '/', label: 'Overview', icon: '⬡', testId: 'nav-overview' },
+  { path: '/app', label: 'Overview', icon: '⬡', testId: 'nav-overview' },
   { path: '/analytics', label: 'Analytics', icon: '⟨⟩', testId: 'nav-analytics' },
   { path: '/team', label: 'Team', icon: '⊛', testId: 'nav-team' },
   { path: '/sessions', label: 'Sessions', icon: '≡', testId: 'nav-sessions' },
@@ -24,7 +24,7 @@ export function Sidebar() {
   const { user } = useAuth();
 
   const isActive = (path: string) => {
-    if (path === '/') return location === '/' || location === '';
+    if (path === '/app') return location === '/app';
     return location.startsWith(path);
   };
 

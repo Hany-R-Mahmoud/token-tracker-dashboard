@@ -1,0 +1,24 @@
+{
+  "copy": {
+    "en": {
+      "name": "Token Tracker Dashboard",
+      "category": "AI usage dashboard",
+      "head": "Trace a usage spike to the sessions behind it.",
+      "intro": "Review spend, token volume and provider signals, then narrow the dashboard to the model, team or session that matters.",
+      "cta": "Open the dashboard",
+      "explore": "Explore sample usage"
+    },
+    "ar": {
+      "name": "Token Tracker Dashboard",
+      "category": "متابعة استهلاك الذكاء الاصطناعي",
+      "head": "اتتبّع قفزة الاستهلاك لحد الجلسات.",
+      "intro": "راجع التكلفة والتوكنز وحالة المزوّد، وبعدها ضيّق العرض للموديل أو الفريق أو الجلسة اللي بتراجعها.",
+      "cta": "افتح لوحة المتابعة",
+      "explore": "استكشف استهلاك توضيحي"
+    }
+  },
+  "images": {
+    "wide": "/landing-wide.webp",
+    "portrait": "/landing-portrait.webp"
+  }
+}

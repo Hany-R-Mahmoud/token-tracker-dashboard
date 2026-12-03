@@ -43,7 +43,7 @@ export default function NotFound() {
         The route you navigated to does not exist in this dashboard.
         Use the sidebar to access one of the available pages.
       </div>
-      <Link href="/">
+      <Link href="/app">
         <div style={{
           marginTop: 8,
           padding: '8px 20px',
