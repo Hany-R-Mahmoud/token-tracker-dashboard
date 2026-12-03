@@ -18,7 +18,7 @@ function Router() {
   return (
     <AppShell>
       <Switch>
-        <Route path="/" component={OverviewPage} />
+        <Route path="/app" component={OverviewPage} />
         <Route path="/analytics" component={AnalyticsPage} />
         <Route path="/team" component={TeamPage} />
         <Route path="/sessions" component={SessionsPage} />

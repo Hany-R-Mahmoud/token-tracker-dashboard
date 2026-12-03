@@ -22,6 +22,10 @@
   ],
   "features": [
     {
+      "en": "Bilingual public homepage at / with the dashboard overview at /app.",
+      "ar": "صفحة عامة بالعربية والإنجليزية، ولوحة المتابعة على المسار /app."
+    },
+    {
       "en": "Spend, token, latency, and throughput visibility",
       "ar": "Spend, token, latency, and throughput visibility"
     },
