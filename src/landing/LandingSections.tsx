@@ -10,7 +10,7 @@ function localized(value: Block | undefined, ar: boolean) {
 }
 
 export function LandingSections({ arabic }: { arabic: boolean }) {
-  return <div id="explore">{(data as Block[]).map((item, index) => <Section key={index} block={item} ar={arabic} />)}</div>;
+  return <div id="explore">{(data as Block[]).map((item, index) => <div key={index}><Section block={item} ar={arabic} /><div className="product-landing__section" style={{paddingBlock: '0 1rem'}}><a className="product-landing__primary" href={index === 0 ? "/analytics" : "/sessions"}>{index === 0 ? (arabic ? "افتح تحليل الاستهلاك" : "Open usage analytics") : (arabic ? "افتح الجلسات التوضيحية" : "Open demo sessions")}</a></div></div>)}</div>;
 }
 
 function Section({ block, ar }: { block: Block; ar: boolean }) {

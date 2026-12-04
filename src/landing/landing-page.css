@@ -1,8 +1,8 @@
 .product-landing {
-  --landing-bg: hsl(var(--background));
-  --landing-ink: hsl(var(--foreground));
-  --landing-primary: hsl(var(--sidebar-primary));
-  --landing-on-primary: hsl(var(--sidebar-primary-foreground));
+  --landing-bg: var(--tt-bg);
+  --landing-ink: var(--tt-text-primary);
+  --landing-primary: var(--tt-accent);
+  --landing-on-primary: var(--tt-bg);
   background: var(--landing-bg);
   color: var(--landing-ink);
   min-height: 100vh;
