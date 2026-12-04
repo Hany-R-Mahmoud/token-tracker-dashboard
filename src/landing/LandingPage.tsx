@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import content from './landing-content.json';
 import { LandingSections } from './LandingSections';
 import './landing-page.css';
@@ -9,7 +9,15 @@ export const landingDescription = copy.en.intro;
 export const landingOrigin = 'https://token-tracker-dashboard.vercel.app/';
 
 export function LandingPage() {
-  const [locale, setLocale] = useState<'ar' | 'en'>('en');
+  const [locale, setLocaleState] = useState<'ar' | 'en'>('en');
+  useEffect(() => {
+    function refresh() { try { setLocaleState(localStorage.getItem('token-tracker:landing-language') === 'ar' ? 'ar' : 'en'); } catch { /* retain session */ } }
+    refresh();
+    const storage = (event: StorageEvent) => { if (event.key === 'token-tracker:landing-language' || event.key === null) refresh(); };
+    window.addEventListener('storage', storage);
+    return () => window.removeEventListener('storage', storage);
+  }, []);
+  const setLocale = (value: 'ar' | 'en') => { setLocaleState(value); try { localStorage.setItem('token-tracker:landing-language', value); } catch { /* session fallback */ } };
   const text = copy[locale];
   const arabic = locale === 'ar';
   return (
@@ -25,10 +33,10 @@ export function LandingPage() {
             <img src={images.wide} alt="" fetchPriority="high" />
           </picture>
           <div className="product-landing__intro">
-            <h1>{text.head}</h1><p>{text.intro}</p>
+            <h1>{text.head}</h1><p>{text.intro}</p><p>{arabic ? 'لوحة المتابعة بالإنجليزي وتستخدم بيانات تجريبية، وليست مرتبطة باستهلاكك الحقيقي. الدخول الحالي للعرض من غير تسجيل حساب؛ صلاحيات المستخدمين الحقيقية غير مفعّلة.' : 'The dashboard is English-only and uses demonstration data, not your actual usage. The current demo needs no sign-in; real user authentication is not enabled.'}</p>
             <div className="product-landing__actions">
 
-              <a className="product-landing__primary" href="/app">{text.cta}</a>
+              <a className="product-landing__primary" href="/app">{arabic ? 'افتح لوحة العرض التجريبية' : 'Open the demo dashboard'}</a>
             </div>
           </div>
         </section>
